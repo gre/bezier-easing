@@ -56,7 +56,7 @@ bezier-easing, or a port of it, is embedded in many projects. Here are some of t
 **Animation**
 
 - [React Native](https://github.com/facebook/react-native/blob/HEAD/packages/react-native/Libraries/Animated/bezier.js) (`Easing.bezier`)
-- [React Native Web](https://github.com/necolas/react-native-web/blob/HEAD/packages/react-native-web/src/vendor/react-native/Animated/bezier.js)
+- [React Native Web](https://github.com/necolas/react-native-web/blob/HEAD/packages/react-native-web/src/vendor/react-native/Animated/bezier.ts)
 - [React Native Reanimated](https://github.com/software-mansion/react-native-reanimated/blob/HEAD/packages/react-native-reanimated/src/Bezier.ts)
 - [Motion](https://github.com/motiondivision/motion/blob/HEAD/packages/motion-utils/src/easing/cubic-bezier.ts) (Framer Motion, modified version)
 - [Popmotion](https://github.com/Popmotion/popmotion/blob/HEAD/packages/popmotion/src/easing/cubic-bezier.ts)
